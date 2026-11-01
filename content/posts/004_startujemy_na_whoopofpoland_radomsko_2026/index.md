@@ -4,7 +4,7 @@ draft: false
 title: 'Piloci Tej FPV startują na Whoop of Poland - Radomsko 2026'
 author: Gordo
 cover:
-  image: 'cover_004_startujemy_na_whoop_of_poland_radomsko_2026.jpg'
+  image: 'cover_004_startujemy_na_whoop_of_poland_radomsko_2026.jpeg'
 ---
 
 28 lutego w Radomsku odbyły się drugie zawody "mini sezonu" ligi Whoop of Poland 2026. Nasz poznański klub reprezentowało pięciu pilotów: Magister, Polop, Chicken, Paskuda i Gordo. 

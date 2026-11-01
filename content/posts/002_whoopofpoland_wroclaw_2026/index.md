@@ -4,7 +4,7 @@ draft: false
 title: 'Piloci Tej FPV po raz pierwszy razem na Whoop of Poland'
 author: 'Gordo'
 cover:
-  image: 'cover_002_startujemy_na_whoop_of_poland_wroclaw_2026.jpg'
+  image: 'cover_002_startujemy_na_whoop_of_poland_wroclaw_2026.jpeg'
 ---
 
 17 stycznia we Wrocławiu odbyły się pierwsze zawody "mini sezonu" ligi Whoop of Poland 2026. Były to również pierwsze zawody, na których poznańscy zawodnicy wystąpili w barwach nowo utworzonego klubu Tej FPV. Naszymi reprezentantami byli: Polop, Paskuda, Tomicki i Gordo. 
@@ -12,8 +12,8 @@ cover:
 ### Format zawodów
 
 W zawodach w klasie MIX wzięło udział 34 zawodników z całej Polski. Klasa MIX oznacza, że zawody odbyły się w nastepującym formacie:
-- eliminacje - (zawodnicy mieli cztery przeloty, w których musieli wykręcić najlepsze czasy na dwóch następujących po sobie okrążeniach. 32 najszybszych pilotów przeszło dalej. Ci, którzy zajęli miejsca od 17 do 32 trafili do drabinki SPORT, miejsca od 1 do 16 trafiły do drabinki ELITE.
-- kwalifikacje - oddzielne dla kategorii SPORT i ELITE. Zawodnicy rywalizowali w wyścigach czteroosobowych o wspięcie się jak najwyżej po szczeblach drabinki. Dwóch najlepszych w każdym przelocie awansowało wyżej a celem było oczywiście dojście do finału.
+- kwalifikacje - (zawodnicy mieli cztery przeloty, w których musieli wykręcić najlepsze czasy na dwóch następujących po sobie okrążeniach. 32 najszybszych pilotów przeszło dalej. Ci, którzy zajęli miejsca od 17 do 32 trafili do drabinki SPORT, miejsca od 1 do 16 trafiły do drabinki ELITE.
+- eliminacje - oddzielne dla kategorii SPORT i ELITE. Zawodnicy rywalizowali w wyścigach czteroosobowych o wspięcie się jak najwyżej po szczeblach drabinki. Dwóch najlepszych w każdym przelocie awansowało wyżej a celem było oczywiście dojście do finału.
 - finały klasy SPORT - jeden wyścig rozstrzygający.
 - finały klasy ELITE - w formacie "chase the ace". Oznacza to, że zwycięzcrą został pilot, który wygrał dwa wyścigi finałowe.
 

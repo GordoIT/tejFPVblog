@@ -4,10 +4,43 @@
     <title>Blog klubu Tej FPV</title>
     <link>http://localhost:1313/</link>
     <description>Recent content on Blog klubu Tej FPV</description>
-    <generator>Hugo -- 0.154.5</generator>
+    <generator>Hugo -- 0.169.0</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 26 May 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 24 Oct 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zawody Whoop of Poland w Gdańsku</title>
+      <link>http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/</link>
+      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/</guid>
+      <description>&lt;p&gt;24 października w auli &lt;a href=&#34;https://conradinum.edu.gdansk.pl/pl&#34;&gt;Szkół Okrętowych i Technicznych CONRADINUM&lt;/a&gt; odbyły się drugie zawody sezonu 2026/2027 ligi Whoop of Poland.&lt;/p&gt;
+&lt;h3 id=&#34;reprezentacja-z-poznania&#34;&gt;Reprezentacja z Poznania&lt;/h3&gt;
+&lt;p&gt;Tym razem lista startowa zapełniała się w niecałe 20 sekund po otwarciu. Sześciu naszych zdołało się zapisać: MGR, Polop, Bunias, Remek Chicken i Gordo.&lt;/p&gt;
+&lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
+&lt;h4 id=&#34;kwalifikacje&#34;&gt;Kwalifikacje&lt;/h4&gt;
+&lt;p&gt;W formacie MIX 40 zawodników miało do wylatania 2x po 3 akumulatory. Celem było wykręcenie dwóch najszybszych następujących po sobie okrążeń. Piloci którzy zajęli miejsca 32, 33, 34 i 35 walczyli o &amp;ldquo;ostateczną pozycję&amp;rdquo; na miejscu 32 i zakwalifikowanie się do eliminacji wraz z zawodnikami z zmiejsc od 1 do 31. W wyścigu &amp;ldquo;last chance&amp;rdquo; leciało dwóch Poznaniaków. Remek doleciał ostatni odpadając z dalszej rywalizacji. Chicken wygrał kwalifikując się do eliminacji klasy SPORT. &lt;a href=&#34;https://www.youtube.com/watch?v=MPAGcsbfS-8&amp;amp;t=20831s&#34;&gt;Obejrzyj ten wyścig tutaj&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Rozpoczynamy sezon 2026/2027 ligi Whoop of Poland</title>
+      <link>http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</link>
+      <pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</guid>
+      <description>&lt;p&gt;26 września w Lubiążu niedaleko Wrocławia odbyły się pierwsze zawody sezonu 2026/2027 ligi Whoop od Poland. Miejcem wydarzenia (trzeci rok z rzędu) był &lt;a href=&#34;https://fundacjalubiaz.org.pl&#34;&gt;klasztor Cystersów&lt;/a&gt; - zabytek z ponad 900-letnią historią. Zapisy otwarto już 10 września o godzinie 18:00 &amp;hellip; a 17 sekund później lista 40 zawodników była pełna.&lt;/p&gt;
+&lt;h3 id=&#34;reprezentacja-z-poznania&#34;&gt;Reprezentacja z Poznania&lt;/h3&gt;
+&lt;p&gt;Ośmiu naszych klubowiczów starało się o miejsce na liście startowej. Połowie się udało, stąd nasz klub reprezentowali: MGR, Janek, Gordo i Ramcel.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Piloci TejFPV na otwarciu hangaru Politechniki Poznańskiej</title>
+      <link>http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/</link>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;W poniedziałek, 22 czerwca 2026 roku, na lotnisku w Kąkolewie obdyło się uroczyste otwarcie nowego hangaru obsługowego Politechniki Poznańskiej. Obiekt o powierzchni nieco ponad 500 metrów kwadratowych będzie pełnił funkcję zaplecza techniczno-logistycznego dla działalnosci lotniczej uczelni [&amp;hellip;]&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[&amp;hellip;] Zaproszeni goście mogli poznać tajniki technologii dronów FPV (First Person View) oraz podziwiać pokazy lotów na specjalnie przygotowanym torze przeszkód. Duże wrażenie wywołały drony wyścigowe, które na otwartej przestrzeni osiągają prędkość nawet 250 km/h. [&amp;hellip;]&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+    </item>
     <item>
       <title>Piloci Tej FPV na finałach Whoop of Poland</title>
       <link>http://localhost:1313/posts/006_finaly_whoop_of_poland_2026/</link>
@@ -20,6 +53,7 @@
 &lt;li&gt;Gordo,&lt;/li&gt;
 &lt;li&gt;Jacohl,&lt;/li&gt;
 &lt;li&gt;MGR,&lt;/li&gt;
+&lt;li&gt;Paskuda,&lt;/li&gt;
 &lt;li&gt;Polop,&lt;/li&gt;
 &lt;li&gt;Ramcel,&lt;/li&gt;
 &lt;li&gt;Remek.&lt;/li&gt;
@@ -45,26 +79,26 @@
 &lt;h3 id=&#34;wyniki&#34;&gt;Wyniki&lt;/h3&gt;
 &lt;h4 id=&#34;najlepsza-trójka-w-klasie-sport&#34;&gt;Najlepsza trójka w klasie SPORT:&lt;/h4&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
-          &lt;th&gt;Pilot&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
-          &lt;td&gt;Hatch FPV&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
-          &lt;td&gt;Mociu&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
-          &lt;td&gt;Hubus&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
+					&lt;th&gt;Pilot&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
+					&lt;td&gt;Hatch FPV&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
+					&lt;td&gt;Mociu&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
+					&lt;td&gt;Hubus&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;W tej klasie, kolejni poznańscy zawodnicy zajęli następujące miejsca:&lt;/p&gt;</description>
     </item>
@@ -84,30 +118,30 @@
 &lt;h3 id=&#34;wyniki&#34;&gt;Wyniki&lt;/h3&gt;
 &lt;h4 id=&#34;najlepsza-trójką-w-klasie-sport&#34;&gt;Najlepsza trójką w klasie SPORT:&lt;/h4&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
-          &lt;th&gt;Pilot&lt;/th&gt;
-          &lt;th&gt;Klub&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
-          &lt;td&gt;OSIN&lt;/td&gt;
-          &lt;td&gt;Warszawski Klub Mikrodronów&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
-          &lt;td&gt;FunOn&lt;/td&gt;
-          &lt;td&gt;—&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
-          &lt;td&gt;&lt;strong&gt;MGR&lt;/strong&gt;&lt;/td&gt;
-          &lt;td&gt;&lt;strong&gt;Tej FPV&lt;/strong&gt;&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
+					&lt;th&gt;Pilot&lt;/th&gt;
+					&lt;th&gt;Klub&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
+					&lt;td&gt;OSIN&lt;/td&gt;
+					&lt;td&gt;Warszawski Klub Mikrodronów&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
+					&lt;td&gt;FunOn&lt;/td&gt;
+					&lt;td&gt;—&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
+					&lt;td&gt;&lt;strong&gt;MGR&lt;/strong&gt;&lt;/td&gt;
+					&lt;td&gt;&lt;strong&gt;Tej FPV&lt;/strong&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;W tej klasie, kolejni poznańscy zawodnicy zajęli następujące miejsca:&lt;/p&gt;</description>
     </item>
@@ -207,34 +241,34 @@
 &lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
 &lt;p&gt;W zawodach w klasie MIX wzięło udział 34 zawodników z całej Polski. Klasa MIX oznacza, że zawody odbyły się w nastepującym formacie:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;eliminacje - (zawodnicy mieli cztery przeloty, w których musieli wykręcić najlepsze czasy na dwóch następujących po sobie okrążeniach. 32 najszybszych pilotów przeszło dalej. Ci, którzy zajęli miejsca od 17 do 32 trafili do drabinki SPORT, miejsca od 1 do 16 trafiły do drabinki ELITE.&lt;/li&gt;
-&lt;li&gt;kwalifikacje - oddzielne dla kategorii SPORT i ELITE. Zawodnicy rywalizowali w wyścigach czteroosobowych o wspięcie się jak najwyżej po szczeblach drabinki. Dwóch najlepszych w każdym przelocie awansowało wyżej a celem było oczywiście dojście do finału.&lt;/li&gt;
+&lt;li&gt;kwalifikacje - (zawodnicy mieli cztery przeloty, w których musieli wykręcić najlepsze czasy na dwóch następujących po sobie okrążeniach. 32 najszybszych pilotów przeszło dalej. Ci, którzy zajęli miejsca od 17 do 32 trafili do drabinki SPORT, miejsca od 1 do 16 trafiły do drabinki ELITE.&lt;/li&gt;
+&lt;li&gt;eliminacje - oddzielne dla kategorii SPORT i ELITE. Zawodnicy rywalizowali w wyścigach czteroosobowych o wspięcie się jak najwyżej po szczeblach drabinki. Dwóch najlepszych w każdym przelocie awansowało wyżej a celem było oczywiście dojście do finału.&lt;/li&gt;
 &lt;li&gt;finały klasy SPORT - jeden wyścig rozstrzygający.&lt;/li&gt;
 &lt;li&gt;finały klasy ELITE - w formacie &amp;ldquo;chase the ace&amp;rdquo;. Oznacza to, że zwycięzcrą został pilot, który wygrał dwa wyścigi finałowe.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&#34;wyniki&#34;&gt;Wyniki&lt;/h3&gt;
 &lt;h4 id=&#34;najlepsza-trójka-w-klasie-sport&#34;&gt;Najlepsza trójka w klasie SPORT:&lt;/h4&gt;
 &lt;table&gt;
-  &lt;thead&gt;
-      &lt;tr&gt;
-          &lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
-          &lt;th&gt;Pilot&lt;/th&gt;
-      &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
-          &lt;td&gt;Papuga&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
-          &lt;td&gt;Kowal&lt;/td&gt;
-      &lt;/tr&gt;
-      &lt;tr&gt;
-          &lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
-          &lt;td&gt;Mociu&lt;/td&gt;
-      &lt;/tr&gt;
-  &lt;/tbody&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
+					&lt;th style=&#34;text-align: right&#34;&gt;Miejsce&lt;/th&gt;
+					&lt;th&gt;Pilot&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥇 1&lt;/td&gt;
+					&lt;td&gt;Papuga&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥈 2&lt;/td&gt;
+					&lt;td&gt;Kowal&lt;/td&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: right&#34;&gt;🥉 3&lt;/td&gt;
+					&lt;td&gt;Mociu&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;p&gt;W tej klasie poznańscy piloci uplasowali się na miejscach:&lt;br&gt;
 #6. Polop&lt;br&gt;

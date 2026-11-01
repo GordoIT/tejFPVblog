@@ -4,7 +4,7 @@ draft: false
 title: 'Piloci Tej FPV na finałach Whoop of Poland'
 author: Gordo
 cover:
-  image: 'cover_006_finaly_whoop_of_poland_2026_1.jpg'
+  image: 'cover_006_finaly_whoop_of_poland_2026.jpeg'
 ---
 
 W dniach 23-24 maja w Łódzkim Instytucie Postępowania Twórczego odbyły się finały mini sezonu ligi Whoop of Poland. Reprezentacja z Poznania liczyła 9 pilotów:
