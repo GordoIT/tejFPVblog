@@ -1,5 +1,5 @@
 ---
-date: '2026-09-26'
+date: '2026-09-28'
 draft: false
 title: 'Rozpoczynamy sezon 2026/2027 ligi Whoop of Poland'
 author: Gordo
@@ -7,7 +7,7 @@ cover:
   image: 'cover_008_nowy_sezon_wop.jpeg'
 ---
 
-26 września w Lubiążu niedaleko Wrocławia odbyły się pierwsze zawody sezonu 2026/2027 ligi Whoop od Poland. Miejcem wydarzenia (trzeci rok z rzędu) był [klasztor Cystersów](https://fundacjalubiaz.org.pl) - zabytek z ponad 900-letnią historią. Zapisy otwarto już 10 września o godzinie 18:00 ... a 17 sekund później lista 40 zawodników była pełna. 
+26 września w Lubiążu niedaleko Wrocławia odbyły się pierwsze zawody sezonu 2026/2027 ligi Whoop od Poland. Miejscem wydarzenia (trzeci rok z rzędu) był [klasztor Cystersów](https://fundacjalubiaz.org.pl) - zabytek z ponad 900-letnią historią. Zapisy otwarto już 10 września o godzinie 18:00 ... a 17 sekund później lista 40 zawodników była pełna. 
 
 ### Reprezentacja z Poznania
 
@@ -16,7 +16,7 @@ Ośmiu naszych klubowiczów starało się o miejsce na liście startowej. Połow
 ### Format zawodów
 
 #### Kwalifikacje
-Klasyczny MIX - zawodnicy latali czwórkami 2x po dwie baterie w celu wykręcenia dwóch po sobie najszybszych okrążeń. Ryzykanci, którzy uplasowali się na miejscach 32, 33, 34 i 35 ścigali się w wyścigu ostatniej szansy - zwyciezca zostawał na 32 pozycji w tabeli i zamykał pulę zawodników, którzy przeszli dalej, do eliminacji.
+Klasyczny MIX - zawodnicy latali czwórkami 2x po dwie baterie w celu wykręcenia dwóch po sobie najszybszych okrążeń. Ryzykanci, którzy uplasowali się na miejscach 32, 33, 34 i 35 ścigali się w wyścigu ostatniej szansy - zwycięzca zostawał na 32 pozycji w tabeli i zamykał pulę zawodników, którzy przeszli dalej, do eliminacji.
 
 #### Eliminacje
 
@@ -39,14 +39,14 @@ Brawo MGR 🥳
 
 W tej klasie, kolejni poznańscy zawodnicy zajęli następujące miejsca:
 
- #6 Gordo  
- #11 Ramcel  	
+- 6. Gordo  
+- 11. Ramcel  	
 
 ... i Janek (będąc bardziej zajęty realizowaniem się jako Race Director) zajął #39 miejsce w klasyfikacji generalnej.
 
 - finał klasy ELITE: czterech finalistów (Bercik, Franio, Raca i Stachu) rywalizowało w formacie Chase the Ace tzn. latali do dwóch wygranych wyścigów. Oto jak po wszystkim prezentowało się podium:
 
-Najlepsza trójka w klasie ELITE czyli zwycięzca całych zawodów:
+Najlepsza trójka w klasie ELITE oraz na całych zawodach:
 | Miejsce | Pilot |
 |------|------|
 | 🥇 | Stachu |
@@ -58,11 +58,11 @@ Najlepsza trójka w klasie ELITE czyli zwycięzca całych zawodów:
 
 #### Janek na kolejnych praktykach przy dyrektorze wyścigów
 
-Nasz klubowy Race Director po raz drugi udzielał się u boku dyrektora zawodów powiększając swoje doświadczenie w organizacji tego typu imprez. Brał udział w analizie DVR'ów i pilnował byśmy nie oszukiwali na trasie. 
+Nasz klubowy Race Director po raz drugi udzielał się u boku dyrektora zawodów powiększając swoje doświadczenie w organizacji tego typu imprez. Brał udział w analizie DVR-ów i pilnował żebyśmy nie oszukiwali na trasie. 
 
 #### Ulepszona strona internetowa Ligi Whoop of Poland 
 
-Na uwagę zasługuje fakt, że zespół Whoop of Poland nie próźnował w przerwie wakacyjnej. Na chwilę przed otwarciem zezonu uruchomił stronę internetową ligi w nowej odsłonie. Każdy zarejestrowany zawodnik otrzymał własny profil z historią swoich osiągnięć i ciekawymi statystykami np. najczęstszym rywalem. 
+Na uwagę zasługuje fakt, że zespół Whoop of Poland nie próżnował w przerwie wakacyjnej. Na chwilę przed otwarciem sezonu uruchomił stronę internetową ligi w nowej odsłonie. Każdy zarejestrowany zawodnik otrzymał własny profil z historią swoich osiągnięć i ciekawymi statystykami np. najczęstszym rywalem. 
 
 Zobacz [tutaj](https://whoopofpoland.pl/pilots)
 
