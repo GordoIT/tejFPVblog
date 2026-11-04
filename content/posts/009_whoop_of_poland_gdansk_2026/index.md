@@ -51,10 +51,14 @@ Najlesza trójka w klasie ELITE:
 | 🥉 | TheRedMati |
 
 W tej klasie, kolejni poznańscy zawodnicy zajęli następujące miejsca:  
- #10 Gordo  
- #14 Polop 
+- 10 Gordo  
+- 14 Polop 
 
-Gratulacje zwłaszcza dla Polopa💪, którego forma stabilnie rośnie 📈. Trenujemy dalej !
+Gratulacje zwłaszcza dla Polopa💪, którego forma stabilnie rośnie 📈. Poniżej Jego najlepszy wyścig.
+
+{{< youtube g8hJ3fJbAkk >}}  
+
+Warto podkreslić, że sukces Polopa to również mały sukces całego klubu. Pierwszy raz dwóch naszych pilotów ścigało się w ELITE ... dopiero się rozkręcamy !
 
 ### Relacje
 
