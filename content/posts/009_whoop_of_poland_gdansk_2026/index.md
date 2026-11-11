@@ -28,7 +28,7 @@ W formacie MIX 40 zawodników miało do wylatania 2x po 3 akumulatory. Celem by�
 
 #### Finały
 
-- finał klasy SPORT: rywalizowali tu DroneFly, Eldronado, Hubus i Jajkub. Po wyścigu finałowym podium prezentowało się następująco:
+**finał klasy SPORT**: rywalizowali tu DroneFly, Eldronado, Hubus i Jajkub. Po wyścigu finałowym podium prezentowało się następująco:
 
 | Miejsce | Pilot |
 |------|------|
@@ -37,11 +37,11 @@ W formacie MIX 40 zawodników miało do wylatania 2x po 3 akumulatory. Celem by�
 | 🥉 | Hubus |
 
 W tej klasie, kolejni poznańscy zawodnicy zajęli następujące miejsca:  
- #11 Chicken  
- #13 MGR  
- #14 Bunias
+- 11 Chicken  
+- 13 MGR  
+- 14 Bunias
 
-- finał klasy ELITE: czterech finalistów (AlToR, Franio, Raca i TheRedMati) rywalizowało w formacie Chase the Ace tzn. latali do dwóch wygranych wyścigów. Tak po wszystkim prezentowało się podium:
+**finał klasy ELITE**: czterech finalistów (AlToR, Franio, Raca i TheRedMati) rywalizowało w formacie Chase the Ace tzn. latali do dwóch wygranych wyścigów. Tak po wszystkim prezentowało się podium:
 
 Najlesza trójka w klasie ELITE:
 | Miejsce | Pilot |

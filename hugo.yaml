@@ -1,5 +1,23 @@
 baseURL: https://tejfpv-blog.pl/
-languageCode: en-us
+
+defaultContentLanguage: pl
+defaultContentLanguageInsubdir: false
+
+languages:
+  pl:
+    label: Polski
+    locale: pl-PL
+    title: Blog Klubu TejFPV
+    weight: 1
+
+  en:
+    label: English
+    locale: en-GB
+    title: TejFPV Club Blog
+    weight: 2
+
+
+languageCode: pl-PL
 title: Blog klubu Tej FPV
 theme: ["PaperMod"]
 
