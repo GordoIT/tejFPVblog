@@ -4,7 +4,7 @@ draft: false
 title: 'The 2026/2027 Whoop of Poland season is underway'
 author: Gordo
 cover:
-  image: 'cover_008_nowy_sezon_wop.jpeg'
+  image: 'cover_008_nowy_sezon_wop_en.jpeg'
 ---
 
 On 26 September, the first race of the 2026/2027 Whoop of Poland season took place in Lubiąż, near Wrocław. For the third year in a row, the event was held at the [Cistercian monastery](https://fundacjalubiaz.org.pl), a historic site with more than 900 years of history. Registration opened on 10 September at 18:00... and 17 seconds later, all 40 places were gone.

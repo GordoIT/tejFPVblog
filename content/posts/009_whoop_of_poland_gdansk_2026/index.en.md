@@ -4,7 +4,7 @@ draft: false
 title: 'Whoop of Poland in Gdańsk'
 author: Gordo
 cover:
-  image: '009_whoop_of_poland_gdansk_2026.jpeg'
+  image: '009_whoop_of_poland_gdansk_2026_en.jpeg'
 ---
 
 On 24 October, the second race of the 2026/2027 Whoop of Poland season took place in the hall of [CONRADINUM Schools of Shipbuilding and Technology](https://conradinum.edu.gdansk.pl/pl) in Gdańsk.

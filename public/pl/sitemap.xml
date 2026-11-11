@@ -2,164 +2,184 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/</loc>
+    <loc>https://tejfpv-blog.pl/</loc>
     <lastmod>2026-10-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/"
+                href="https://tejfpv-blog.pl/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/"
+                href="https://tejfpv-blog.pl/en/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>https://tejfpv-blog.pl/posts/</loc>
     <lastmod>2026-10-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/"
+                href="https://tejfpv-blog.pl/posts/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/"
+                href="https://tejfpv-blog.pl/en/posts/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/</loc>
+    <loc>https://tejfpv-blog.pl/posts/009_whoop_of_poland_gdansk_2026/</loc>
     <lastmod>2026-10-24T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/"
+                href="https://tejfpv-blog.pl/posts/009_whoop_of_poland_gdansk_2026/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/009_whoop_of_poland_gdansk_2026/"
+                href="https://tejfpv-blog.pl/en/posts/009_whoop_of_poland_gdansk_2026/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/008_2_radionauci_wywiad/</loc>
+    <loc>https://tejfpv-blog.pl/posts/008_2_radionauci_wywiad/</loc>
     <lastmod>2026-10-06T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="pl-PL"
+                href="https://tejfpv-blog.pl/posts/008_2_radionauci_wywiad/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-GB"
+                href="https://tejfpv-blog.pl/en/posts/008_2_radionauci_wywiad/"
+                />
   </url><url>
-    <loc>http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</loc>
+    <loc>https://tejfpv-blog.pl/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</loc>
     <lastmod>2026-09-28T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/"
+                href="https://tejfpv-blog.pl/posts/008_nowy_sezon_whoop_of_poland_2026_2027/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/008_nowy_sezon_whoop_of_poland_2026_2027/"
+                href="https://tejfpv-blog.pl/en/posts/008_nowy_sezon_whoop_of_poland_2026_2027/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/</loc>
+    <loc>https://tejfpv-blog.pl/posts/007_tej_na_politechnice_poznanskiej/</loc>
     <lastmod>2026-07-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/"
+                href="https://tejfpv-blog.pl/posts/007_tej_na_politechnice_poznanskiej/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/007_tej_na_politechnice_poznanskiej/"
+                href="https://tejfpv-blog.pl/en/posts/007_tej_na_politechnice_poznanskiej/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/006_finaly_whoop_of_poland_2026/</loc>
+    <loc>https://tejfpv-blog.pl/posts/006_finaly_whoop_of_poland_2026/</loc>
     <lastmod>2026-05-26T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/006_finaly_whoop_of_poland_2026/"
+                href="https://tejfpv-blog.pl/posts/006_finaly_whoop_of_poland_2026/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/006_finaly_whoop_of_poland_2026/"
+                href="https://tejfpv-blog.pl/en/posts/006_finaly_whoop_of_poland_2026/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</loc>
+    <loc>https://tejfpv-blog.pl/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</loc>
     <lastmod>2026-03-29T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/"
+                href="https://tejfpv-blog.pl/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/"
+                href="https://tejfpv-blog.pl/en/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/004_2_tejfpv_w_radiu_poznan/</loc>
+    <loc>https://tejfpv-blog.pl/posts/004_2_tejfpv_w_radiu_poznan/</loc>
     <lastmod>2026-03-16T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/004_2_tejfpv_w_radiu_poznan/"
+                href="https://tejfpv-blog.pl/posts/004_2_tejfpv_w_radiu_poznan/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/004_2_tejfpv_w_radiu_poznan/"
+                href="https://tejfpv-blog.pl/en/posts/004_2_tejfpv_w_radiu_poznan/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</loc>
+    <loc>https://tejfpv-blog.pl/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</loc>
     <lastmod>2026-03-01T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/004_startujemy_na_whoopofpoland_radomsko_2026/"
+                href="https://tejfpv-blog.pl/posts/004_startujemy_na_whoopofpoland_radomsko_2026/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/004_startujemy_na_whoopofpoland_radomsko_2026/"
+                href="https://tejfpv-blog.pl/en/posts/004_startujemy_na_whoopofpoland_radomsko_2026/"
                 />
   </url><url>
-    <loc>http://localhost:1313/posts/003_zwolnienia_dla_pilotow_fpv/</loc>
+    <loc>https://tejfpv-blog.pl/posts/003_zwolnienia_dla_pilotow_fpv/</loc>
     <lastmod>2026-02-15T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="pl-PL"
+                href="https://tejfpv-blog.pl/posts/003_zwolnienia_dla_pilotow_fpv/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-GB"
+                href="https://tejfpv-blog.pl/en/posts/003_zwolnienia_dla_pilotow_fpv/"
+                />
   </url><url>
-    <loc>http://localhost:1313/posts/002_whoopofpoland_wroclaw_2026/</loc>
+    <loc>https://tejfpv-blog.pl/posts/002_whoopofpoland_wroclaw_2026/</loc>
     <lastmod>2026-01-18T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/posts/002_whoopofpoland_wroclaw_2026/"
+                href="https://tejfpv-blog.pl/posts/002_whoopofpoland_wroclaw_2026/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/posts/002_whoopofpoland_wroclaw_2026/"
+                href="https://tejfpv-blog.pl/en/posts/002_whoopofpoland_wroclaw_2026/"
                 />
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>https://tejfpv-blog.pl/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/categories/"
+                href="https://tejfpv-blog.pl/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/categories/"
+                href="https://tejfpv-blog.pl/en/categories/"
                 />
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>https://tejfpv-blog.pl/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="pl-PL"
-                href="http://localhost:1313/tags/"
+                href="https://tejfpv-blog.pl/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="en-GB"
-                href="http://localhost:1313/en/tags/"
+                href="https://tejfpv-blog.pl/en/tags/"
                 />
   </url>
 </urlset>

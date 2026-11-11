@@ -4,7 +4,7 @@ draft: false
 title: 'TejFPV pilots at the opening of the Poznań University of Technology hangar'
 author: Gordo
 cover:
-  image: 'cover_007_tej_dla_politechniki.jpeg'
+  image: 'cover_007_tej_dla_politechniki_en.jpeg'
 ---
 
 > On Monday, 22 June 2026, the new maintenance hangar of Poznań University of Technology was officially opened at the airport in Kąkolewo. The building, covering just over 500 square metres, will serve as technical and logistical support for the university's aviation activities [...]

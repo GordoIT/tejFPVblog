@@ -4,7 +4,7 @@ draft: false
 title: 'TejFPV on Radio Poznań'
 author: Gordo
 cover:
-  image: 'cover_004_2_tejfpv_w_radiu_poznan.jpeg'
+  image: 'cover_004_2_tejfpv_w_radiu_poznan_en.jpeg'
 ---
 
 On 9 March 2026, our club members Marcin Jeziółkowski (aka Magister) and Tomek Drzewiecki (aka Chicken) were invited to Radio Poznań by our new clubmate Jacek Pohl for an interview.

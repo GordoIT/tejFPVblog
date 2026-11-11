@@ -1,108 +1,54 @@
 ---
-date: '2026-02-15'
+date: '2026-01-18'
 draft: false
-title: 'Changes to the rules for FPV flights'
+title: 'Tej FPV pilots compete together at Whoop of Poland for the first time'
 author: 'Gordo'
 cover:
-  image: 'cover_003_zmiany_w_przepisach_dla_pilotow_fpv.jpg'
+  image: 'cover_002_startujemy_na_whoop_of_poland_wroclaw_2026_en.jpeg'
 ---
 
-This article is aimed at FPV pilots who build their own drones or buy ready-made kits imported from China. It covers the use of drones without a C0, C1, C2, etc. class marking, and explains how to legally fly them.
+On 17 January, the first race of the 2026 Whoop of Poland "Mini Season" took place in Wrocław. It was also the first race where pilots from Poznań competed in the colours of the newly formed Tej FPV club. Our representatives were Polop, Paskuda, Tomicki and Gordo.
 
-### Useful terms
+### Race Format
 
-<ul>
-  <li><strong>DIY</strong> — (Do It Yourself) — a DIY drone is one you build yourself, as well as a drone without a C0, C1, etc. class marking,</li>
-  <li><strong>AGL</strong> — (Above Ground Level) the height measured above the ground directly below the drone, rather than above sea level or the take-off point,</li>
-  <li><strong>uninvolved person</strong> — a person who is not involved in the operation,</li>
-  <li><strong>assembly of people</strong> — a group of people where an individual cannot move freely because of the crowd.</li>
-</ul>
+34 pilots from all over Poland took part in the MIX class. The MIX format worked as follows:
 
-### FPV flight rules in Poland from 12 February 2026
+- **qualifying** — pilots had four runs to set their best time over two consecutive laps. The fastest 32 pilots moved on. Those finishing 17th to 32nd went into the SPORT bracket, while places 1st to 16th went into the ELITE bracket.
+- **eliminations** — separate brackets for SPORT and ELITE. Pilots raced in groups of four, fighting their way up the bracket. The two fastest pilots in each race moved on, with the obvious goal of reaching the final.
+- **SPORT final** — a single race decided the winner.
+- **ELITE final** — run in the "chase the ace" format, meaning the winner was the pilot who won two final races.
 
-<table style="border-collapse: collapse; width: 100%;">
-  <thead>
-    <tr>
-      <th style="border: 1px solid #ccc; padding: 8px;">drone type</th>
-      <th style="border: 1px solid #ccc; padding: 8px;">DIY up to 250 g</th>
-      <th style="border: 1px solid #ccc; padding: 8px;">DIY up to 25 kg</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">required competency</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">A1</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">A3</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">permitted speed</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">19 m/s</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">no limit</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">flight in built-up areas</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">not prohibited</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">at least 150 m horizontally from residential, commercial, industrial or recreational areas</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">horizontal distance from uninvolved people</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">a safe distance, at the pilot's discretion</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">flight only over an area where it can reasonably be assumed that no uninvolved person will appear</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">flying directly over an uninvolved person</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">not prohibited</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">PROHIBITED</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">flying over assemblies of people</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">PROHIBITED</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">PROHIBITED</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">observer</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">not required</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">not required</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">maximum distance from pilot</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">200 m</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">500 m</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">maximum flight altitude</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">50 m AGL</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">50 m AGL</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">do I need third-party liability insurance?</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">no, it is voluntary</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">yes, for a minimum of 50,000 <a href="https://pl.wikipedia.org/wiki/Specjalne_prawa_ciągnienia?wprov=srpw1_0" target="_blank">SDR</a></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">Check-In required in the <a href="https://www.pansa.pl/dronetower/" target="_blank">DroneTower</a> app</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">YES</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">YES</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #ccc; padding: 8px;">operator number on the drone</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">REQUIRED</td>
-      <td style="border: 1px solid #ccc; padding: 8px;">REQUIRED</td>
-    </tr>
-  </tbody>
-</table>
+### Results
 
-A1/A3 competency is obtained by completing a free course and passing a free exam on the <a href="https://drony.gov.pl" target="_blank">drony.gov.pl</a> platform.
+#### Top three in SPORT:
 
-### Do FPV flights require higher-level competencies such as STS?
+| Place | Pilot |
+|-------:|------|
+| 🥇 1 | Papuga |
+| 🥈 2 | Kowal |
+| 🥉 3 | Mociu |
 
-The only situation where an FPV pilot may benefit from having STS competency is when they need to fly in a CTR:
+The Poznań pilots finished in the following places:
+- 6th — Polop
+- 7th — Paskuda
+- 19th — Tomicki
 
-- less than 1 km from the airport fence,
-- 1–6 km from the airport fence and above 50 m AGL,
-- more than 6 km from the airport fence and above 100 m AGL.
+#### Top three in ELITE:
 
-In these areas, the Polish Air Navigation Services Agency does not issue flight permissions to pilots who only hold A1/A3 or A2 competency. You can find more information on the <a href="https://www.pansa.pl/zasady-wykonywania-lotow-bsp-w-kategorii-szczegolnej/" target="_blank">pansa.pl</a> website.
+| Place | Pilot |
+|-------:|------|
+| 🥇 1 | Split |
+| 🥈 2 | Pan Dron |
+| 🥉 3 | TheRedMati |
 
-Source:
-<a href="https://ulc.gov.pl/drony/odstepstwa-altmoc/fpv" target="_blank">Civil Aviation Authority</a>
+Representing Tej FPV, Gordo finished 6th in the class 💪
+
+### Report
+
+The full event broadcast is available on the official Whoop of Poland league channel...
+
+{{< youtube LQffVI5ZmjU >}}
+
+...and the Instagram profile has a reel with photos and the full results table.
+
+{{< instagram DTqtI6cDHc1 >}}

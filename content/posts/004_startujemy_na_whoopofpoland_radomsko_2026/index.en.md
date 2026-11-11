@@ -4,7 +4,7 @@ draft: false
 title: 'Tej FPV pilots compete at Whoop of Poland — Radomsko 2026'
 author: Gordo
 cover:
-  image: 'cover_004_startujemy_na_whoop_of_poland_radomsko_2026.jpeg'
+  image: 'cover_004_startujemy_na_whoop_of_poland_radomsko_2026_en.jpeg'
 ---
 
 On 28 February, the second race of the 2026 Whoop of Poland "Mini Season" took place in Radomsko. Our Poznań club was represented by five pilots: Magister, Polop, Chicken, Paskuda and Gordo.

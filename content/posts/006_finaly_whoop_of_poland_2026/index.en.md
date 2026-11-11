@@ -4,7 +4,7 @@ draft: false
 title: 'Tej FPV pilots at the Whoop of Poland finals'
 author: Gordo
 cover:
-  image: 'cover_006_finaly_whoop_of_poland_2026.jpeg'
+  image: 'cover_006_finaly_whoop_of_poland_2026_en.jpeg'
 ---
 
 On 23–24 May, the finals of the Whoop of Poland Mini Season took place at the [Łódź Institute of Creative Practice](https://ipt.pl/). The Poznań team had nine pilots:

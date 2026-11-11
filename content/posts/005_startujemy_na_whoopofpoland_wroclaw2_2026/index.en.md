@@ -4,7 +4,7 @@ draft: false
 title: 'Tej FPV pilots compete at Whoop of Poland — back in Wrocław'
 author: Gordo
 cover:
-  image: 'cover_005_startujemy_na_whoop_of_poland_wroclaw_2_2026.jpeg'
+  image: 'cover_005_startujemy_na_whoop_of_poland_wroclaw_2_2026_en.jpeg'
 ---
 
 On 28 March, the third race of the 2026 Whoop of Poland "Mini Season" took place in Wrocław. Our Poznań club was represented by seven pilots: Polop, Bunias, Chicken, Paskuda, Gordo and two debutants, Ramcel and Hagios.

@@ -4,7 +4,7 @@ draft: false
 title: 'Jacohl talks to Radionauts'
 author: Gordo
 cover:
-  image: 'cover_008_2_radionauci.jpeg'
+  image: 'cover_008_2_radionauci_en.jpeg'
 ---
 
 Our clubmate Jacek Pohl (aka Jacohl) works as a radio producer at Radio Poznań. His colleague Anna Jaworska invited him to join her for an interview on the "Radionauts" programme.
