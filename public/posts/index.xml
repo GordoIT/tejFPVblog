@@ -2,17 +2,29 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on Blog Klubu TejFPV</title>
-    <link>https://tejfpv-blog.pl/posts/</link>
+    <link>http://localhost:1313/posts/</link>
     <description>Recent content in Posts on Blog Klubu TejFPV</description>
-    <generator>Hugo -- 0.169.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>pl-PL</language>
-    <lastBuildDate>Sat, 24 Oct 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://tejfpv-blog.pl/posts/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Zawody Whoop of Poland w Olsztynie Jurajskim</title>
+      <link>http://localhost:1313/posts/010_whoop_of_poland_olsztyn_jurajski_2026/</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/010_whoop_of_poland_olsztyn_jurajski_2026/</guid>
+      <description>&lt;p&gt;21 listopada w &lt;a href=&#34;http://www.archiwum.olsztyn-jurajski.pl/kategorie/gminny_osrodek_sportu_i_rekreacji&#34;&gt;Gminnym Ośrodku Sportu i Rekreacji&lt;/a&gt; w Olsztynie Jurajskim odbyły się trzecie zawody sezonu 2026/2027 ligi Whoop of Poland.&lt;/p&gt;
+&lt;h3 id=&#34;kto-reprezentował-poznań-&#34;&gt;Kto reprezentował Poznań ?&lt;/h3&gt;
+&lt;p&gt;Ja - Gordo. Samego mnie wysłali 😂&lt;/p&gt;
+&lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
+&lt;h4 id=&#34;kwalifikacje&#34;&gt;Kwalifikacje&lt;/h4&gt;
+&lt;p&gt;Odpowiadając na rosnące zainteresowanie zawodami, organizatorzy po raz pierwszy - testowo - otworzyli zapisy dla 44 zawodników, czyli o 4 więcej niż zwykle. To czy taka liczba miejsc się utrzyma zależy nie tylko od możliwości technicznych dostępnej infrastruktury ale również od dyscypliny samych zawodników - co podkreślono podczas otwarcia zawodów.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Zawody Whoop of Poland w Gdańsku</title>
-      <link>https://tejfpv-blog.pl/posts/009_whoop_of_poland_gdansk_2026/</link>
+      <link>http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/</link>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/009_whoop_of_poland_gdansk_2026/</guid>
+      <guid>http://localhost:1313/posts/009_whoop_of_poland_gdansk_2026/</guid>
       <description>&lt;p&gt;24 października w auli &lt;a href=&#34;https://conradinum.edu.gdansk.pl/pl&#34;&gt;Szkół Okrętowych i Technicznych CONRADINUM&lt;/a&gt; odbyły się drugie zawody sezonu 2026/2027 ligi Whoop of Poland.&lt;/p&gt;
 &lt;h3 id=&#34;reprezentacja-z-poznania&#34;&gt;Reprezentacja z Poznania&lt;/h3&gt;
 &lt;p&gt;Tym razem lista startowa zapełniała się w niecałe 20 sekund po otwarciu. Sześciu naszych zdołało się zapisać: MGR, Polop, Bunias, Remek Chicken i Gordo.&lt;/p&gt;
@@ -22,9 +34,9 @@
     </item>
     <item>
       <title>Wywiad Jacohla dla Radionautów</title>
-      <link>https://tejfpv-blog.pl/posts/008_2_radionauci_wywiad/</link>
+      <link>http://localhost:1313/posts/008_2_radionauci_wywiad/</link>
       <pubDate>Tue, 06 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/008_2_radionauci_wywiad/</guid>
+      <guid>http://localhost:1313/posts/008_2_radionauci_wywiad/</guid>
       <description>&lt;p&gt;Nasz klubowy kolega Jacek Pohl (ksywa Jacohl) na co dzień pracuje jako realizator w Radiu Poznań. Został poproszony przez radiową koleżankę Annę Jaworską o rozmowę w audycji „Radionauci”.
 Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych słuchaczy.&lt;/p&gt;
 &lt;p&gt;Pełna relacja do odsłuchania na naszym kanale YouTube.&lt;/p&gt;
@@ -34,18 +46,18 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Rozpoczynamy sezon 2026/2027 ligi Whoop of Poland</title>
-      <link>https://tejfpv-blog.pl/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</link>
+      <link>http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</link>
       <pubDate>Mon, 28 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</guid>
+      <guid>http://localhost:1313/posts/008_nowy_sezon_whoop_of_poland_2026_2027/</guid>
       <description>&lt;p&gt;26 września w Lubiążu niedaleko Wrocławia odbyły się pierwsze zawody sezonu 2026/2027 ligi Whoop od Poland. Miejscem wydarzenia (trzeci rok z rzędu) był &lt;a href=&#34;https://fundacjalubiaz.org.pl&#34;&gt;klasztor Cystersów&lt;/a&gt; - zabytek z ponad 900-letnią historią. Zapisy otwarto już 10 września o godzinie 18:00 &amp;hellip; a 17 sekund później lista 40 zawodników była pełna.&lt;/p&gt;
 &lt;h3 id=&#34;reprezentacja-z-poznania&#34;&gt;Reprezentacja z Poznania&lt;/h3&gt;
 &lt;p&gt;Ośmiu naszych klubowiczów starało się o miejsce na liście startowej. Połowie się udało, stąd nasz klub reprezentowali: MGR, Janek, Gordo i Ramcel.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Piloci TejFPV na otwarciu hangaru Politechniki Poznańskiej</title>
-      <link>https://tejfpv-blog.pl/posts/007_tej_na_politechnice_poznanskiej/</link>
+      <link>http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/</link>
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/007_tej_na_politechnice_poznanskiej/</guid>
+      <guid>http://localhost:1313/posts/007_tej_na_politechnice_poznanskiej/</guid>
       <description>&lt;blockquote&gt;
 &lt;p&gt;W poniedziałek, 22 czerwca 2026 roku, na lotnisku w Kąkolewie odbyło się uroczyste otwarcie nowego hangaru obsługowego Politechniki Poznańskiej. Obiekt o powierzchni nieco ponad 500 metrów kwadratowych będzie pełnił funkcję zaplecza techniczno-logistycznego dla działalności lotniczej uczelni [&amp;hellip;]&lt;/p&gt;
 &lt;/blockquote&gt;
@@ -55,9 +67,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Piloci Tej FPV na finałach Whoop of Poland</title>
-      <link>https://tejfpv-blog.pl/posts/006_finaly_whoop_of_poland_2026/</link>
+      <link>http://localhost:1313/posts/006_finaly_whoop_of_poland_2026/</link>
       <pubDate>Tue, 26 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/006_finaly_whoop_of_poland_2026/</guid>
+      <guid>http://localhost:1313/posts/006_finaly_whoop_of_poland_2026/</guid>
       <description>&lt;p&gt;W dniach 23-24 maja w &lt;a href=&#34;https://ipt.pl/&#34;&gt;Łódzkim Instytucie Postępowania Twórczego&lt;/a&gt; odbyły się finały mini sezonu ligi Whoop of Poland. Reprezentacja z Poznania liczyła 9 pilotów:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Bunias,&lt;/li&gt;
@@ -76,9 +88,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Piloci Tej FPV startują na Whoop of Poland - ponownie we Wrocławiu</title>
-      <link>https://tejfpv-blog.pl/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</link>
+      <link>http://localhost:1313/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</link>
       <pubDate>Sun, 29 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</guid>
+      <guid>http://localhost:1313/posts/005_startujemy_na_whoopofpoland_wroclaw2_2026/</guid>
       <description>&lt;p&gt;28 marca we Wrocławiu odbyły się trzecie zawody &amp;ldquo;Mini Sezonu&amp;rdquo; ligi Whoop of Poland 2026. Nasz poznański klub reprezentowało siedmiu pilotów: Polop, Bunias, Chicken, Paskuda, Gordo oraz dwóch debiutantów: Ramcel i Hagios.&lt;/p&gt;
 &lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
 &lt;p&gt;W zawodach w klasie MIX wzięło udział 40 zawodników z całej Polski oraz Czech. Klasa MIX oznacza, że zawody odbyły się w nastepującym formacie:&lt;/p&gt;
@@ -116,9 +128,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>TejFPV w Radiu Poznań</title>
-      <link>https://tejfpv-blog.pl/posts/004_2_tejfpv_w_radiu_poznan/</link>
+      <link>http://localhost:1313/posts/004_2_tejfpv_w_radiu_poznan/</link>
       <pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/004_2_tejfpv_w_radiu_poznan/</guid>
+      <guid>http://localhost:1313/posts/004_2_tejfpv_w_radiu_poznan/</guid>
       <description>&lt;p&gt;9 marca 2026 roku nasi klubowicze Marcin Jeziółkowski (ksywa Magister) i Tomek Drzewiecki (ksywa Chicken), na zaproszenie nowego kolegi Jacka Pohla, udzielili wywiadu w Radiu Poznań.&lt;/p&gt;
 &lt;p&gt;Rozmowa dotyczyła dronów sportowych, &lt;a href=&#34;https://tejfpv.pl/links/index.html&#34;&gt;poznańskiego klubu TejFPV&lt;/a&gt;, polskiej ligi &lt;a href=&#34;https://www.whoopofpoland.pl&#34;&gt;WhoopofPoland&lt;/a&gt; oraz popularnych zastosowań dronów.&lt;/p&gt;
 &lt;p&gt;Zapraszamy do odsłuchania i obejrzenia pełnej relacji na naszym kanale YouTube.&lt;/p&gt;
@@ -128,9 +140,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Piloci Tej FPV startują na Whoop of Poland - Radomsko 2026</title>
-      <link>https://tejfpv-blog.pl/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</link>
+      <link>http://localhost:1313/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</guid>
+      <guid>http://localhost:1313/posts/004_startujemy_na_whoopofpoland_radomsko_2026/</guid>
       <description>&lt;p&gt;28 lutego w Radomsku odbyły się drugie zawody &amp;ldquo;Mini Sezonu&amp;rdquo; ligi Whoop of Poland 2026. Nasz poznański klub reprezentowało pięciu pilotów: Magister, Polop, Chicken, Paskuda i Gordo.&lt;/p&gt;
 &lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
 &lt;p&gt;W zawodach w klasie MIX wzięło udział 39 zawodników z całej Polski. Klasa MIX oznacza, że zawody odbyły się w nastepującym formacie:&lt;/p&gt;
@@ -171,9 +183,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Zmiany w przepisach dotyczące lotów FPV</title>
-      <link>https://tejfpv-blog.pl/posts/003_zwolnienia_dla_pilotow_fpv/</link>
+      <link>http://localhost:1313/posts/003_zwolnienia_dla_pilotow_fpv/</link>
       <pubDate>Sun, 15 Feb 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/003_zwolnienia_dla_pilotow_fpv/</guid>
+      <guid>http://localhost:1313/posts/003_zwolnienia_dla_pilotow_fpv/</guid>
       <description>&lt;p&gt;Artykuł skierowany jest do pilotów FPV, którzy samodzielnie budują swoje fpv&amp;rsquo;ałki lub kupują zestawy sprowadzone z Chin. Dotyczy więc wykorzystania dronów nieoznaczonych klasą C0, C1, C2 itd. Z niego dowiecie się jak legalnie używać Waszych maszyn.&lt;/p&gt;
 &lt;h3 id=&#34;przydatne-pojęcia&#34;&gt;Przydatne pojęcia&lt;/h3&gt;
 &lt;ul&gt;
@@ -258,9 +270,9 @@ Wywiad odbył się 4 października 2026 roku i był skierowany do najmłodszych 
     </item>
     <item>
       <title>Piloci Tej FPV po raz pierwszy razem na Whoop of Poland</title>
-      <link>https://tejfpv-blog.pl/posts/002_whoopofpoland_wroclaw_2026/</link>
+      <link>http://localhost:1313/posts/002_whoopofpoland_wroclaw_2026/</link>
       <pubDate>Sun, 18 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://tejfpv-blog.pl/posts/002_whoopofpoland_wroclaw_2026/</guid>
+      <guid>http://localhost:1313/posts/002_whoopofpoland_wroclaw_2026/</guid>
       <description>&lt;p&gt;17 stycznia we Wrocławiu odbyły się pierwsze zawody &amp;ldquo;Mini Sezonu&amp;rdquo; ligi Whoop of Poland 2026. Były to również pierwsze zawody, na których poznańscy zawodnicy wystąpili w barwach nowo utworzonego klubu Tej FPV. Naszymi reprezentantami byli: Polop, Paskuda, Tomicki i Gordo.&lt;/p&gt;
 &lt;h3 id=&#34;format-zawodów&#34;&gt;Format zawodów&lt;/h3&gt;
 &lt;p&gt;W zawodach w klasie MIX wzięło udział 34 zawodników z całej Polski. Klasa MIX oznacza, że zawody odbyły się w następującym formacie:&lt;/p&gt;
