@@ -4,7 +4,7 @@ draft: false
 title: 'Whoop of Poland Christmas Edition'
 author: Gordo
 cover:
-    image: '011_whoop_of_poland_wroclaw.jpeg'
+    image: '011_whoop_of_poland_wroclaw_en.jpeg'
 ---
 
 On December 5th, the fourth round of the 2026/2027 Whoop of Poland season took place at the 3D Printing Center in Wrocław. Besides the racing itself, the organizers added a little extra fun — a contest for the best Christmas costume... but let's save that for dessert. First, let's take a look at how the racing went.
