@@ -55,3 +55,4 @@ Mnie (Gordo) udało się dostać do ELITE rzutem na taśmę, na 16 pozycji, gdzi
 Transmisja z całego wydarzenia dostepna jest na oficjalnym kanale ligi Whoop of Poland.
 
 {{< youtube 9rhYORRKggc >}}
+
