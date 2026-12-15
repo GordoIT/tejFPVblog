@@ -43,7 +43,7 @@ Wszyscy zawodnicy, którzy przeszli kwalifikacje zostali podzielenie wg najlepsz
 | 🥈 | Franio |   
 | 🥉 | Knitter FPV |  
 
-Poniżej wyścig, w którym Gordo cały prowadził aż ... tuż przed metą przydzwonił w dmuchanego Świętego Mikołaja 🙈🙉🙊 
+Poniżej wyścig, w którym Gordo prowadził aż ... tuż przed metą przydzwonił w dmuchanego Świętego Mikołaja 🙈🙉🙊 
 
 {{< youtube pO5LnP9wYc0 >}}
 
