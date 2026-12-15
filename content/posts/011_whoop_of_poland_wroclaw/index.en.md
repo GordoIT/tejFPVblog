@@ -33,19 +33,19 @@ All pilots who made it through the qualifications were then split into two class
 
 ***SPORT class final:*** Johny1234, Warwas, Bej_Con and Marcin battled it out in the final. After the race, the podium looked like this:
 
-| Place | Pilot |
-| 🥇 | Johny1234 |
-| 🥈 | Warwas |
-| 🥉 | Bej_Con |
+| Place | Pilot |   
+| 🥇 | Johny1234 |   
+| 🥈 | Warwas |   
+| 🥉 | Bej_Con |   
 
 ***ELITE class final:*** The four finalists — Bercin, Raca, Franio and Knitter FPV — competed in a Chase the Ace format, meaning the first pilot to win two races took the title. In the end, the podium was:
 
-| Place | Pilot |
-| 🥇 | Raca |
-| 🥈 | Franio |
-| 🥉 | Knitter FPV |
+| Place | Pilot |   
+| 🥇 | Raca |  
+| 🥈 | Franio |  
+| 🥉 | Knitter FPV |  
 
-Here's the race where Gordo led from start to finish... until he absolutely smashed into an inflatable Santa Claus just before the finish line. 🙈🙉🙊
+Here's the race where Gordo led from start to finish... until he absolutely smashed into an Santa Claus Gate just before the finish line. 🙈🙉🙊
 
 {{< youtube pO5LnP9wYc0 >}}
 
@@ -54,10 +54,6 @@ Here's the race where Gordo led from start to finish... until he absolutely smas
 There was also a little extra entertainment during the event — a contest for the best Christmas costume. Quite a few pilots took up the challenge and spent the whole day racing around in costume.
 
 Szepan FPV took first place with his ***Santa Claus*** costume. ***Exen as a Christmas tree*** came second, while ***de'Fronsak as an elf*** took third. There were also a Grinch, a gingerbread man and several snowflakes joining in on the fun.
-
-Here's a short clip from the costume awards 😁
-
-{{< youtube DmrcrgcPcjQ >}}
 
 ### Race coverage
 

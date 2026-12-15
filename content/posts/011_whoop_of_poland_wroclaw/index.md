@@ -31,17 +31,17 @@ Wszyscy zawodnicy, którzy przeszli kwalifikacje zostali podzielenie wg najlepsz
 
 ***finał klasy SPORT***: rywalizowali tu Johny1234, Warwas, Bej_Con i Marcin. Po wyścigu finałowym podium prezentowało się następująco:
 
-| Miejsce | Pilot |
-| 🥇 | Johny1234 |
-| 🥈 | Warwas | 
-| 🥉 | Bej_Con |
+| Miejsce | Pilot |  
+| 🥇 | Johny1234 |  
+| 🥈 | Warwas |   
+| 🥉 | Bej_Con |  
 
 ***finały klasy ELITE***: czterech finalistów (Bercin, Raca, Franio i Knitter FPV) rywalizowało w formacie Chase the Ace tzn. latali do dwóch wygranych wyścigów. Po wszystkim tak ukształtowało się podium:
 
-| Miejsce | Pilot |
-| 🥇 | Raca |
-| 🥈 | Franio | 
-| 🥉 | Knitter FPV |
+| Miejsce | Pilot |  
+| 🥇 | Raca |  
+| 🥈 | Franio |   
+| 🥉 | Knitter FPV |  
 
 Poniżej wyścig, w którym Gordo cały wyścig prowadził i ... tuż przed metą przydzwonił w dmuchanego Świętego Mikołaja 🙈🙉🙊 
 
@@ -49,9 +49,7 @@ Poniżej wyścig, w którym Gordo cały wyścig prowadził i ... tuż przed met�
 
 ### Konkurs na mikołajkowe przebranie
 
-W trakcie zawodów dodatkową atrakcją był konkurs na najlepsze przebranie mikołajkowe. Wielu zaowdników podjęło wyzwanie i przez cały dzień paradowało w przebraniu. Szepan FPV otrzymał pierwszą nagrodę za przebranie ***Mikołaja***. Drugi był ***Exen jako choinka***, trzeci ***de'Fronsak jako elf***. Byli też Grinch, Ciastek i śnieżynki. Poniżej fragment z rozdania nagród za przebrania 😁
-
-{{< youtube DmrcrgcPcjQ >}}
+W trakcie zawodów dodatkową atrakcją był konkurs na najlepsze przebranie mikołajkowe. Wielu zaowdników podjęło wyzwanie i przez cały dzień paradowało w przebraniu. Szepan FPV otrzymał pierwszą nagrodę za przebranie ***Mikołaja***. Drugi był ***Exen jako choinka***, trzeci ***de'Fronsak jako elf***. Byli też Grinch, Ciastek i śnieżynki.
 
 
 ### Relacja
